@@ -13,7 +13,7 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 
 </div>
 
-![ClipDeck library with clips sorted into show folders](images/library.jpg)
+![ClipDeck in action: point at a clip, filter by color, and open the preview](images/demo.webp)
 
 ## Why VJs need it
 
@@ -24,6 +24,8 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 | One app to convert, one to trim, one for audio, one to download | All of it in one window |
 | "Missing file" or a broken clip at the venue | Check show finds it before you leave home |
 | Copying clips to a USB drive one by one | Collect copies the whole show in one go |
+
+![ClipDeck library with clips sorted into show folders](images/library.jpg)
 
 ## Everything it can do
 
@@ -41,6 +43,12 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 - **Hide originals:** when a clip already has a DXV or HAP version, you see only the one you need.
 - **Duplicates:** finds extra copies of the same file, **even when the file names are different**, so you can free up disk space.
 
+One click on the red dot shows only the red clips:
+
+![Library filtered to show only red clips](images/filter-color.jpg)
+
+More filters for type, motion, and codec:
+
 ![Filter by type, motion, and codec](images/filter.jpg)
 
 ### 📁 One folder for each show
@@ -50,12 +58,16 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 - Drop files or folders from Explorer to add them.
 - Hide the sidebar or make it wider when you need more space.
 
+![A show folder with Opening, Performance, and Closing subfolders](images/folders.jpg)
+
 ### ℹ See the details of every clip
 
 - Codec, resolution, frame rate, length, and file size, all in one line above the preview.
 - Point at a clip in the library to see its resolution, length, codec, and alpha without opening it.
 - A small label shows clips that are not DXV, HAP, or WAV yet, such as `H.264` or `MP3`.
 - Right-click a clip to show it in Explorer or copy its path.
+
+![Point at a clip to see its resolution, length, and codec](images/clip-info.jpg)
 
 ### ▶ Preview and trim
 
@@ -84,7 +96,7 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 - Select one clip or many, and drag them onto the clip slots in Arena.
 - Clips that are already in your decks get a mark, so you don't add them twice.
 
-![Select many clips and drag them to Arena](images/select-clips.jpg)
+![Dragging one clip, then three clips, from ClipDeck into Resolume Arena](images/drag-to-arena.webp)
 
 ### ✅ Check your show before you go
 
