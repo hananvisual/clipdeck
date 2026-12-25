@@ -13,7 +13,7 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 
 </div>
 
-![ClipDeck in action: point at a clip, filter by color, and open the preview](images/demo.webp)
+![Dragging one clip, then three clips, from ClipDeck into Resolume Arena](images/drag-to-arena.webp)
 
 ## Why VJs need it
 
@@ -42,6 +42,8 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 - **Favorites:** press `F` or click the heart to keep your best clips close.
 - **Hide originals:** when a clip already has a DXV or HAP version, you see only the one you need.
 - **Duplicates:** finds extra copies of the same file, **even when the file names are different**, so you can free up disk space.
+
+![ClipDeck in action: point at a clip, filter by color, and open the preview](images/demo.webp)
 
 One click on the red dot shows only the red clips:
 
@@ -96,7 +98,7 @@ More filters for type, motion, and codec:
 - Select one clip or many, and drag them onto the clip slots in Arena.
 - Clips that are already in your decks get a mark, so you don't add them twice.
 
-![Dragging one clip, then three clips, from ClipDeck into Resolume Arena](images/drag-to-arena.webp)
+![Clips dragged from ClipDeck, now playing in Arena](images/clips-in-arena.jpg)
 
 ### ✅ Check your show before you go
 
