@@ -75,6 +75,7 @@ More filters for type, motion, and codec:
 
 - Click a clip to watch it in full, with sound. DXV and HAP work too.
 - Set **In** and **Out**, watch the loop, and save only that part as a new clip.
+- Drag the slider, and the picture follows your mouse.
 - Change the volume or mute the sound.
 - Go to the next clip with the arrow keys, without closing the preview.
 
@@ -160,7 +161,10 @@ The first time, ClipDeck gets the download tools it needs (about 68 MB, only onc
 
 - Uses almost no CPU when you are not doing anything.
 - Converting runs at low priority, and the preview pauses when you minimize ClipDeck.
-- Updates are easy: ClipDeck tells you when a new version is ready, and you click **Update now**.
+- Updates are easy: ClipDeck shows what is new, and you click **Update now**.
+- Keep working while the update downloads. It installs only when you click **Install & reopen**.
+
+![Update window with the download progress](images/update.webp)
 
 ## Keyboard shortcuts
 
