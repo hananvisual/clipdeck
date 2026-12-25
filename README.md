@@ -82,14 +82,15 @@ More filters for type, motion, and codec:
 
 ### ⚡ Convert video for Arena
 
-- Turn MP4, MOV, and other videos into **DXV3**, **HAP**, **HAP Alpha**, or **HAP Q**.
+- Turn MP4, MOV, and other videos into **DXV3**, **DXV3 with alpha**, **HAP**, **HAP Alpha**, or **HAP Q**.
+- **Auto** picks for you: DXV3 for normal clips, DXV3 with alpha for transparent clips.
 - Convert **many clips at once**. Clips that are already DXV or HAP are skipped.
 - Change the size, keep or remove the sound, and choose the folder and file name.
 - See the progress of every file in **Queue**, and keep working while it runs.
 - A warning shows which files in a folder are not ready for Arena, with one **Convert all** button.
 - **Your original files are never changed.**
 
-> DXV3 from ClipDeck is Normal Quality without alpha. For DXV3 with alpha or High Quality, one click opens the clip in Resolume Alley.
+> DXV3 from ClipDeck is Normal Quality. Transparent clips work in Arena with the default Alpha Type, Premultiplied. For High Quality, one click opens the clip in Resolume Alley.
 
 ![Convert settings](images/convert.jpg)
 
