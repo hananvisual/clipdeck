@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hananvisual/clipdeck/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-7c5cff?style=for-the-badge" alt="Download for Windows" height="42"></a>
+  <a href="https://github.com/hananvisual/clipdeck/releases/latest/download/Install-ClipDeck.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-7c5cff?style=for-the-badge" alt="Download for Windows" height="52"></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/price-free-2ea043" alt="Free">
 </p>
 
-<p align="center">Free · No account · No ads</p>
+<p align="center">One click gets the latest version (about 45 MB) · Free · No account · No ads</p>
 
 | ⬇ [Install](#install) | 🆕 [What's new](#-new-in-11-google-drive) | ✨ [Features](#everything-it-can-do) | 🚀 [Start in one minute](#start-in-one-minute) | ❓ [Questions](#questions) |
 | --- | --- | --- | --- | --- |
@@ -226,13 +226,13 @@ The first time, ClipDeck gets the download tools it needs (about 68 MB, only onc
 
 ## Install
 
-1. **[Download ClipDeck](https://github.com/hananvisual/clipdeck/releases/latest)**: choose the file `ClipDeck-Setup-….exe`.
-2. Open it and click **Install**.
+1. **[Click here to download ClipDeck](https://github.com/hananvisual/clipdeck/releases/latest/download/Install-ClipDeck.exe)**. The download starts right away.
+2. Open the file `Install-ClipDeck.exe` and click **Install**.
 3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
 
 > **Why does Windows show this?** The installer does not have a paid certificate yet, so Windows doesn't know it. Only continue with a file you downloaded from this page.
->
-> You don't need the `.sig` file. ClipDeck uses it to check that updates are real.
+
+Looking for an older version? See [all releases](https://github.com/hananvisual/clipdeck/releases).
 
 ## Start in one minute
 
@@ -263,7 +263,7 @@ To see which clips are already in your decks, turn on the webserver in Arena: **
 
 ### Ready for your next show?
 
-**[⬇ Download ClipDeck, free](https://github.com/hananvisual/clipdeck/releases/latest)**
+**[⬇ Download ClipDeck, free](https://github.com/hananvisual/clipdeck/releases/latest/download/Install-ClipDeck.exe)**
 
 Made by a VJ, for VJs: **HANAN VJ**<br>
 [TikTok](https://www.tiktok.com/@hanandifaa) · [Instagram](https://www.instagram.com/hanandifa/)
