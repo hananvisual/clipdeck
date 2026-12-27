@@ -1,17 +1,30 @@
-<div align="center">
+<p align="center">
+  <img src="images/logo.png" alt="ClipDeck logo" width="120">
+</p>
 
-# ClipDeck
+<h1 align="center">ClipDeck</h1>
 
-### Stop searching for clips. Start playing them.
+<h3 align="center">Stop searching for clips. Start playing them.</h3>
 
-The free clip library for VJs who use **Resolume Arena**.<br>
-Find, preview, trim, convert, and drag your clips into Arena, all in one window.
+<p align="center">
+  The free clip library for VJs who use <b>Resolume Arena</b>.<br>
+  Find, preview, trim, convert, and drag your clips into Arena, all in one window.
+</p>
 
-**[⬇ Download ClipDeck for Windows](https://github.com/hananvisual/clipdeck/releases/latest)**
+<p align="center">
+  <a href="https://github.com/hananvisual/clipdeck/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-7c5cff?style=for-the-badge" alt="Download for Windows" height="42"></a>
+</p>
 
-Free · No account · No ads · Windows 10 and 11 (64-bit)
+<p align="center">
+  <a href="https://github.com/hananvisual/clipdeck/releases/latest"><img src="https://img.shields.io/github/v/release/hananvisual/clipdeck?label=version&color=7c5cff" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-2a2c36" alt="Windows 10 and 11, 64-bit">
+  <img src="https://img.shields.io/badge/price-free-2ea043" alt="Free">
+</p>
 
-</div>
+<p align="center">Free · No account · No ads</p>
+
+| ⬇ [Install](#install) | 🆕 [What's new](#-new-in-11-google-drive) | ✨ [Features](#everything-it-can-do) | 🚀 [Start in one minute](#start-in-one-minute) | ❓ [Questions](#questions) |
+| --- | --- | --- | --- | --- |
 
 ![Dragging one clip, then three clips, from ClipDeck into Resolume Arena](images/drag-to-arena.webp)
 
@@ -23,13 +36,37 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 | Windows can't play your DXV files | Preview DXV and HAP in full, with sound |
 | One app to convert, one to trim, one for audio, one to download | All of it in one window |
 | "Missing file" or a broken clip at the venue | Check show finds it before you leave home |
+| A client sends a Google Drive link, and you download everything just to look | Play the files from the link first, then download only what you need |
 | Copying clips to a USB drive one by one | Collect copies the whole show in one go |
 
 ![ClipDeck library with clips sorted into show folders](images/library.jpg)
 
+## 🆕 New in 1.1: Google Drive
+
+Your client sends a Google Drive folder. Paste the link, and **look at everything before you download anything**.
+
+![A client's Google Drive folder in ClipDeck, with four files selected](images/google-drive.jpg)
+
+1. Click **+** next to **Google Drive** and paste the link to the shared folder. You can save many links.
+2. Open the subfolders and look at the files, like in File Explorer.
+3. Click a video or audio file to **play it straight from the internet**, with sound.
+4. Tick what you need, or click **Select all**, then click **Download**.
+5. Choose the show folder. The files go in with the same subfolders, ready to use.
+
+![Playing a video from Google Drive before downloading it](images/google-drive-preview.jpg)
+
+Keep working while it downloads. If it stops halfway, download the file again and it continues.
+
+![Downloading the selected files, with the progress of each file](images/google-drive-download.jpg)
+
+- **No Google login.** The folder only has to be shared with "Anyone with the link".
+- **Refresh** finds files your client added later. Files you already have are marked **Downloaded**.
+- PDF and PowerPoint files show their first page and can be downloaded too. ClipDeck does not play them.
+- Google Docs, Sheets, and Slides are not listed. Ask your client for a PDF or PPTX.
+
 ## Everything it can do
 
-[Find clips](#-find-the-right-clip-in-seconds) · [Folders](#-one-folder-for-each-show) · [Clip info](#ℹ-see-the-details-of-every-clip) · [Preview and trim](#-preview-and-trim) · [Convert video](#-convert-video-for-arena) · [Drag into Arena](#-drag-straight-into-resolume-arena) · [Check show](#-check-your-show-before-you-go) · [Collect](#-collect-the-whole-show) · [YouTube](#-download-youtube-videos) · [Audio](#-convert-audio-to-wav) · [Images](#-resize-and-convert-images)
+[Find clips](#-find-the-right-clip-in-seconds) · [Folders](#-one-folder-for-each-show) · [Clip info](#ℹ-see-the-details-of-every-clip) · [Preview and trim](#-preview-and-trim) · [Convert video](#-convert-video-for-arena) · [Drag into Arena](#-drag-straight-into-resolume-arena) · [Check show](#-check-your-show-before-you-go) · [Collect](#-collect-the-whole-show) · [Google Drive](#-new-in-11-google-drive) · [YouTube](#-download-youtube-videos) · [Audio](#-convert-audio-to-wav) · [Images](#-resize-and-convert-images)
 
 ### 🔍 Find the right clip in seconds
 
@@ -212,6 +249,8 @@ To see which clips are already in your decks, turn on the webserver in Arena: **
 
 **Do I need Resolume Arena?** No. You can use the library, preview, convert, and download without it. ClipDeck is just made to work best with Arena.
 
+**Are files from Google Drive downloaded automatically?** No. You only see them. A file is saved to your computer when you click Download.
+
 **Where is my library saved?** On your own computer. Nothing is uploaded.
 
 **Does it work on Mac?** Not now. Only Windows 10 and 11.
@@ -229,6 +268,6 @@ To see which clips are already in your decks, turn on the webserver in Arena: **
 Made by a VJ, for VJs: **HANAN VJ**<br>
 [TikTok](https://www.tiktok.com/@hanandifaa) · [Instagram](https://www.instagram.com/hanandifa/)
 
-<sub>ClipDeck is not affiliated with Resolume or YouTube.</sub>
+<sub>ClipDeck is not affiliated with Resolume, Google, or YouTube.</sub>
 
 </div>
