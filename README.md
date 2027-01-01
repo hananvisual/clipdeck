@@ -23,7 +23,7 @@
 
 <p align="center">One click gets the latest version (about 45 MB) · Free · No account · No ads</p>
 
-| ⬇ [Install](#install) | 🆕 [What's new](#-new-in-11-google-drive) | ✨ [Features](#everything-it-can-do) | 🚀 [Start in one minute](#start-in-one-minute) | ❓ [Questions](#questions) |
+| ⬇ [Install](#install) | 🆕 [What's new](#-new-in-12-fx) | ✨ [Features](#everything-it-can-do) | 🚀 [Start in one minute](#start-in-one-minute) | ❓ [Questions](#questions) |
 | --- | --- | --- | --- | --- |
 
 ![Dragging one clip, then three clips, from ClipDeck into Resolume Arena](images/drag-to-arena.webp)
@@ -37,11 +37,29 @@
 | One app to convert, one to trim, one for audio, one to download | All of it in one window |
 | "Missing file" or a broken clip at the venue | Check show finds it before you leave home |
 | A client sends a Google Drive link, and you download everything just to look | Play the files from the link first, then download only what you need |
+| Building the same effects again for every composition | Save an effect once, and drag it into any composition |
 | Copying clips to a USB drive one by one | Collect copies the whole show in one go |
 
 ![ClipDeck library with clips sorted into show folders](images/library.jpg)
 
-## 🆕 New in 1.1: Google Drive
+## 🆕 New in 1.2: FX
+
+You made a great effect in Arena. **Save it once, and use it in every composition.**
+
+![Two saved effects selected on the FX page in ClipDeck](images/fx.jpg)
+
+1. In Arena, click a clip with effects.
+2. In ClipDeck, open **FX** and click **Save from Arena**. All settings are kept.
+3. Open any composition and drag the effect onto a clip slot.
+
+- **Many at once:** select several effects and drag them together.
+- **Folders and names:** keep "Fast strobe" and "Slow strobe" apart, even when they use the same plugin.
+- **Move to another computer:** export your effects to one file and import it there. You can add the plugin files too.
+- **Not in Arena** shows you which effects need a plugin that is not installed.
+
+> Dragging effects needs the webserver in Arena: **Preferences > Webserver**. An effect replaces what is in the slot. Plugin licenses are not exported: paid plugins must be activated on each computer. Only share plugins you are allowed to share.
+
+## 🌐 Google Drive
 
 Your client sends a Google Drive folder. Paste the link, and **look at everything before you download anything**.
 
@@ -66,7 +84,7 @@ Keep working while it downloads. If it stops halfway, download the file again an
 
 ## Everything it can do
 
-[Find clips](#-find-the-right-clip-in-seconds) · [Folders](#-one-folder-for-each-show) · [Clip info](#ℹ-see-the-details-of-every-clip) · [Preview and trim](#-preview-and-trim) · [Convert video](#-convert-video-for-arena) · [Drag into Arena](#-drag-straight-into-resolume-arena) · [Check show](#-check-your-show-before-you-go) · [Collect](#-collect-the-whole-show) · [Google Drive](#-new-in-11-google-drive) · [YouTube](#-download-youtube-videos) · [Audio](#-convert-audio-to-wav) · [Images](#-resize-and-convert-images)
+[Find clips](#-find-the-right-clip-in-seconds) · [Folders](#-one-folder-for-each-show) · [Clip info](#ℹ-see-the-details-of-every-clip) · [Preview and trim](#-preview-and-trim) · [Convert video](#-convert-video-for-arena) · [Drag into Arena](#-drag-straight-into-resolume-arena) · [Check show](#-check-your-show-before-you-go) · [Collect](#-collect-the-whole-show) · [FX](#-new-in-12-fx) · [Google Drive](#-google-drive) · [YouTube](#-download-youtube-videos) · [Audio](#-convert-audio-to-wav) · [Images](#-resize-and-convert-images)
 
 ### 🔍 Find the right clip in seconds
 
@@ -241,7 +259,7 @@ Looking for an older version? See [all releases](https://github.com/hananvisual/
 3. Click **Convert** if your clips are not DXV yet.
 4. Drag them into Arena.
 
-To see which clips are already in your decks, turn on the webserver in Arena: **Preferences > Webserver**.
+To drag effects and see which clips are already in your decks, turn on the webserver in Arena: **Preferences > Webserver**.
 
 ## Questions
 
